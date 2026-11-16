@@ -104,6 +104,7 @@ For true bilateral symmetry you need depth — a 2D photograph of a slightly tur
 
 ## Geometry and measurement tooling
 
+- [face-metrics](https://github.com/Robin2027/face-metrics) — Zero-dependency JavaScript implementation of the mirrored-Procrustes symmetry index and the anthropometric ratios listed above; every output carries its formula and the landmark indices it read. Runs in Node and in the browser, with MediaPipe 468/478 and dlib 68 input.
 - [SciPy `procrustes`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.procrustes.html) — Least-squares alignment of two landmark configurations in one call; the whole preprocessing step of a symmetry pipeline.
 - [trimesh](https://github.com/mikedh/trimesh) — Mesh loading, slicing and distance queries; the usual way to compute a mid-sagittal plane from a reconstructed 3D face.
 - [Open3D](https://github.com/isl-org/Open3D) — Point-cloud registration and ICP, useful when aligning a 3D scan to a template before measuring.
